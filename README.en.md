@@ -24,3 +24,4 @@ Before deploying a mining agent server, ensure the following:
 A computer (Windows or Ubuntu) with internet access to deploy the agent server
 Both the computer and the mining machines must be on the same local area network (LAN).
 Note: Once configured, this computer will function as the mining agent server and must keep MinerAgent running for long periods of time.
+m
